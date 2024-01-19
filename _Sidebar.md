@@ -4,3 +4,4 @@
   - [JUnit 5](Introduction-to-Unit-Testing#junit-5)
   - [Getting Started](Introduction-to-Unit-Testing#getting-started)
 - [[Given When Then Pattern]]
+- [[Assert Multiple Conditions]]
