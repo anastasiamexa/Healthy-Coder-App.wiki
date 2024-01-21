@@ -16,3 +16,6 @@
   - [@CsvFileSource](Parameterized-Tests#csvfilesource)
 - [[Assumptions]]
 - [[Organize Tests]]
+- [[Mockito Basics]]
+ - [Basic concepts](Mockito-Basics#basic-concepts)
+ - [Mocks vs Spies](Mockito-Basics#mocks-vs-spies)
